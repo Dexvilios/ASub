@@ -1,1 +1,13 @@
-# clash
+# Changed To ASub
+HardTimes 
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/protocols/slipnet-enc.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/masterdns.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/cottendns.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/stormdns.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/slipnet_mixed.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/ssh.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/nm-dns.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/nm-vless.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/slipnet-enc.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/all/slipnet.txt
+https://raw.githubusercontent.com/shervinofpersia/SlipNet/refs/heads/main/%E2%98%ACSH%CE%9EN%E2%84%A2.txt
